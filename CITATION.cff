@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "Global Logistics Performance & Supply Chain Benchmark Dataset — 50-row preview"
+message: "Cite the underlying World Bank LPI source and identify IT Altitudes Inc. as the independent compiler of this preview."
+authors:
+  - name: "IT Altitudes Inc."
+type: dataset
+url: "https://github.com/ITAltitudesDataset/global-logistics-performance-dataset-preview"

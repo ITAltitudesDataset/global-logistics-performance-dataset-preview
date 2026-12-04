@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-labelledby="t d">
+<title id="t">IT Altitudes Global Logistics Performance Dataset</title>
+<desc id="d">Historical World Bank Logistics Performance Index benchmark preview, 2007 to 2023, with 50-row public sample and buyer kit documentation.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06152e"/><stop offset=".55" stop-color="#073b69"/><stop offset="1" stop-color="#041329"/></linearGradient>
+ <linearGradient id="aqua" x2="1"><stop stop-color="#04c9e9"/><stop offset="1" stop-color="#0a8bd2"/></linearGradient>
+ <linearGradient id="lime" x2="1"><stop stop-color="#86ff55"/><stop offset="1" stop-color="#19ca62"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#48c9ff" opacity=".3"/></pattern>
+</defs>
+<rect width="1600" height="620" fill="url(#bg)"/><rect width="1600" height="620" fill="url(#dots)"/>
+<path d="M0 525 Q250 485 500 525 T1000 525 T1600 490 V620 H0Z" fill="#05264b" opacity=".8"/>
+<path d="M0 525 Q250 485 500 525 T1000 525 T1600 490" fill="none" stroke="#12c8ff" stroke-width="3" opacity=".65"/>
+<g transform="translate(42 34)">
+ <rect width="340" height="100" rx="8" fill="#fff"/>
+ <rect width="82" height="82" fill="#07b8e9"/>
+ <path d="M41 11 L76 72 L41 54 L6 72Z" fill="#fff"/>
+ <path d="M41 27 L62 67 L41 55 L20 67Z" fill="#05d72a"/>
+ <rect x="82" width="258" height="82" fill="#08b9eb"/>
+ <text x="99" y="57" font-family="Arial" font-size="43" font-weight="700" fill="#fff">IT Altitudes</text>
+ <text x="170" y="94" font-family="Arial" font-size="17" font-weight="700" text-anchor="middle" fill="#009bd0">Right Solutions @ Any Time</text>
+</g>
+<text x="430" y="78" fill="#f5fbff" font-family="Arial" font-size="24" letter-spacing="5">RESEARCH &amp; ANALYTICS DATASET</text>
+<text x="54" y="218" fill="#fff" font-family="Arial" font-size="66" font-weight="800">GLOBAL LOGISTICS</text>
+<text x="54" y="290" fill="#22dfff" font-family="Arial" font-size="66" font-weight="800">PERFORMANCE DATASET</text>
+<rect x="55" y="316" width="860" height="48" rx="10" fill="#9cf4fc"/>
+<text x="80" y="349" fill="#062449" font-family="Arial" font-size="28" font-weight="700">Historical World Bank LPI 1.0  •  2007–2023</text>
+<text x="58" y="412" fill="#d9edfb" font-family="Arial" font-size="23">Country-level benchmarking across customs, infrastructure,</text>
+<text x="58" y="445" fill="#d9edfb" font-family="Arial" font-size="23">international shipments, logistics competence, tracking &amp; timeliness.</text>
+<g transform="translate(980 95)" stroke="#31d7ff" stroke-width="4" fill="none" opacity=".9">
+ <path d="M40 175 Q190 20 340 160 T590 120" stroke-width="2"/>
+ <circle cx="40" cy="175" r="8" fill="#29d7ff"/><circle cx="190" cy="75" r="8" fill="#29d7ff"/><circle cx="340" cy="160" r="8" fill="#29d7ff"/><circle cx="480" cy="94" r="8" fill="#29d7ff"/><circle cx="590" cy="120" r="8" fill="#29d7ff"/>
+ <path d="M35 250 L570 250 L535 284 L80 284Z" fill="#082b52" stroke="#56dfff"/>
+ <path d="M118 250 L170 196 H365 L413 250Z" fill="#0b4774"/>
+ <path d="M160 205 H210 V245 H160Z" fill="#f39c36" stroke="#f9cc76"/><path d="M214 205 H264 V245 H214Z" fill="#16a6d4"/><path d="M268 205 H318 V245 H268Z" fill="#e15c48"/><path d="M322 205 H372 V245 H322Z" fill="#1397bc"/>
+ <path d="M410 250 V112 H423 V250 M423 112 L498 112 L480 128 H423 M480 128 V250" stroke="#ffbb52"/>
+ <path d="M0 298 Q100 286 200 298 T400 298 T600 298" stroke="#19bde7"/>
+</g>
+<g transform="translate(48 490)">
+ <rect width="355" height="82" rx="18" fill="#072b52" stroke="#23d5ff" stroke-width="2"/>
+ <text x="24" y="39" fill="#9af35d" font-family="Arial" font-size="38" font-weight="800">1,079</text><text x="170" y="36" fill="#fff" font-family="Arial" font-size="19" font-weight="700">Country-edition</text><text x="170" y="60" fill="#c7e5f8" font-family="Arial" font-size="17">records*</text>
+ <rect x="375" width="275" height="82" rx="18" fill="#072b52" stroke="#23d5ff" stroke-width="2"/>
+ <text x="398" y="39" fill="#9af35d" font-family="Arial" font-size="38" font-weight="800">170</text><text x="510" y="49" fill="#fff" font-family="Arial" font-size="21" font-weight="700">Economies*</text>
+ <rect x="670" width="275" height="82" rx="18" fill="#072b52" stroke="#23d5ff" stroke-width="2"/>
+ <text x="695" y="39" fill="#9af35d" font-family="Arial" font-size="38" font-weight="800">7</text><text x="760" y="49" fill="#fff" font-family="Arial" font-size="21" font-weight="700">Editions</text>
+ <rect x="965" width="275" height="82" rx="18" fill="#072b52" stroke="#23d5ff" stroke-width="2"/>
+ <text x="990" y="39" fill="#9af35d" font-family="Arial" font-size="38" font-weight="800">19</text><text x="1050" y="49" fill="#fff" font-family="Arial" font-size="21" font-weight="700">Indicator series*</text>
+ <rect x="1260" width="245" height="82" rx="18" fill="url(#lime)"/>
+ <text x="1382" y="32" text-anchor="middle" fill="#062449" font-family="Arial" font-size="22" font-weight="800">50-ROW</text><text x="1382" y="58" text-anchor="middle" fill="#062449" font-family="Arial" font-size="22" font-weight="800">PREVIEW</text>
+</g>
+<text x="800" y="606" text-anchor="middle" fill="#c9e9f8" font-family="Arial" font-size="16">*Full-kit figures are publisher-provided specifications from the supplied workbook overview.</text>
+</svg>
