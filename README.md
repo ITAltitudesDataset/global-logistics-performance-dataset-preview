@@ -1,0 +1,2 @@
+# global-logistics-performance-dataset-preview
+Historical World Bank Logistics Performance Index (LPI 1.0) reference dataset covering country-level logistics performance across customs, infrastructure, international shipments, logistics competence, tracking &amp; tracing, and timeliness. Includes a 50-row preview in CSV, Excel, JSON &amp; Parquet. Historical research data, not live shipment tracking.
