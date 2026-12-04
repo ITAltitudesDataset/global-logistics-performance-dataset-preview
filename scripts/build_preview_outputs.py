@@ -123,6 +123,36 @@ wb.save(XLSX)
 # Rebuild Parquet from the same validated preview CSV.
 df.to_parquet(PARQUET, index=False, engine="pyarrow")
 
+# Round-trip checks: generated machine-readable and spreadsheet formats must
+# retain the same 50 rows and 29 fields as the source CSV.
+parquet_back = pd.read_parquet(PARQUET, engine="pyarrow")
+pd.testing.assert_frame_equal(
+    df.reset_index(drop=True),
+    parquet_back[df.columns].reset_index(drop=True),
+    check_dtype=False, check_exact=False, rtol=1e-12, atol=1e-12
+)
+
+xlsx_back = pd.read_excel(
+    XLSX, sheet_name="50-Row Preview",
+    dtype={"Country": "string", "ISO3_Code": "string", "ISO2_Code": "string", "World_Bank_2_Code": "string"}
+)
+pd.testing.assert_frame_equal(
+    df.reset_index(drop=True),
+    xlsx_back[df.columns].reset_index(drop=True),
+    check_dtype=False, check_exact=False, rtol=1e-10, atol=1e-10
+)
+
+json_back = pd.read_json(
+    ROOT / "Global_Logistics_50_Row_Buyer_Preview.json",
+    orient="records",
+    dtype={"Country": "string", "ISO3_Code": "string", "ISO2_Code": "string", "World_Bank_2_Code": "string"}
+)
+pd.testing.assert_frame_equal(
+    df.reset_index(drop=True),
+    json_back[df.columns].reset_index(drop=True),
+    check_dtype=False, check_exact=False, rtol=1e-12, atol=1e-12
+)
+
 # Preview-only charts; these are not complete population rankings.
 edition_counts = df["Edition_Year"].value_counts().sort_index()
 region_counts = df["Region"].fillna("Not supplied").value_counts().sort_values()
