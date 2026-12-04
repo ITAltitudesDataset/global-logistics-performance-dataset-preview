@@ -14,8 +14,8 @@ This report covers the four preview files supplied for this repository. It does 
 |---|---|---|---|
 | CSV | `Global_Logistics_50_Row_Buyer_Preview.csv` | PASS | Read successfully; 50 rows × 29 fields. |
 | JSON | `Global_Logistics_50_Row_Buyer_Preview.json` | PASS | Read successfully; 50 objects × 29 fields; ordered values and fields match CSV exactly. |
-| Excel | `Global_Logistics_50_Row_Buyer_Preview.xlsx` | PASS | Supplied workbook opens; `50-Row Preview` sheet has 50 rows × 29 columns and cell values match CSV. Workbook also includes `Preview Overview`, `Data Dictionary`, and `License & Sources` sheets. |
-| Parquet | `Global_Logistics_50_Row_Buyer_Preview.parquet` | PARTIAL | File identified as Apache Parquet and both leading/trailing `PAR1` signatures are present. A Parquet reader engine was not available in the validation environment, so row/schema/value parity could not be independently checked. |
+| Excel | `Global_Logistics_50_Row_Buyer_Preview.xlsx` | PASS | Rebuilt by GitHub Actions from the repository CSV; `50-Row Preview` sheet was read back and compared against all 50 × 29 CSV values. Workbook includes `Preview Overview`, `50-Row Preview`, `Data Dictionary`, and `License & Sources` sheets. |
+| Parquet | `Global_Logistics_50_Row_Buyer_Preview.parquet` | PASS | Rebuilt from the repository CSV using `pyarrow`; read back with `pandas.read_parquet` and compared against all 50 × 29 source CSV values in the successful GitHub Actions build. |
 
 ## Preview structure checks
 
@@ -60,6 +60,13 @@ The supplied data dictionary states that confidence bounds are included where su
 - The preview has one row per sampled Country + Edition_Year pair; no duplicate keys were found.
 - CSV and JSON were compared field-by-field after normalizing null values; they matched exactly.
 - The Excel preview data sheet was compared against the CSV; field names, row order, and values matched.
-- Parquet container signatures were checked, but the data rows and schema were not parsed in this environment. Re-validate Parquet with `pyarrow` or another Parquet reader after download.
+- The original Parquet upload was signature-checked during staging, but the published repository Parquet artifact is regenerated from the CSV by GitHub Actions and passed a read-back value comparison.
 - These checks assess file structure and consistency, not the underlying survey validity, country ranking methodology, or fitness for a particular business decision.
 - The complete buyer kit was not supplied here, so its 1,079 master rows, 19,205 indicator rows, and associated documentation were not independently validated in this report.
+
+
+## Published repository build verification
+
+GitHub Actions workflow **Build preview workbook, Parquet and charts** completed successfully on 4 December 2026. The workflow regenerated the Excel workbook, Parquet file, and preview chart assets from the committed 50-row CSV. The second build run also completed round-trip checks for the generated Excel, Parquet, and JSON outputs against the CSV source.
+
+Workflow run: https://github.com/ITAltitudesDataset/global-logistics-performance-dataset-preview/actions/runs/47278867854
